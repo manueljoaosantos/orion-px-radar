@@ -1,0 +1,57 @@
+# =========================
+# Arduino / Embedded
+# =========================
+
+# Build folders (Arduino IDE 2.x)
+build/
+out/
+
+# Temporary Arduino IDE files
+*.ino.cpp
+*.elf
+*.hex
+*.bin
+*.map
+
+# Object files
+*.o
+*.a
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+*.code-workspace
+
+# =========================
+# Arduino CLI
+# =========================
+arduino-cli.yaml
+
+# =========================
+# PlatformIO (if used later)
+# =========================
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Local config
+# =========================
+*.local
+.env
